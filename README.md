@@ -9,10 +9,13 @@
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/sai-phaneendhra-a209b1339/">
-<img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://github.com/CaptainThunderer">
-<img src="https://img.shields.io/badge/GitHub-CaptainThunderer-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-CaptainThunderer-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://ai-suite-website-dusky.vercel.app/">
+<img src="https://img.shields.io/badge/AI%20Suite-Project%20Website-00BCEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AI Suite"/>
 </a>
 
 </div>
@@ -23,15 +26,15 @@
 
 I'm **Sai Phaneendhra Gaddam**, a Computer Science and Engineering student specializing in Data Science at **Sreenidhi Institute of Science and Technology (SNIST)**.
 
-I'm passionate about building intelligent applications, developing scalable software solutions and exploring the intersection of Artificial Intelligence, Machine Learning and Software Engineering.
+My interests lie at the intersection of Artificial Intelligence, Software Engineering and Data Science. I enjoy designing and developing practical applications, engineering backend systems, exploring intelligent architectures and transforming complex ideas into functional products.
 
-I enjoy working across the development lifecycle — from problem-solving and system architecture to backend engineering, AI integration and application development.
+From building an integrated desktop AI ecosystem to developing repository analysis tools and collaborating on multi-user applications, I focus on understanding the engineering behind the products I build.
 
-- 🎓 B.Tech CSE – Data Science | SNIST | 2028
+- 🎓 B.Tech CSE – Data Science | SNIST | Class of 2028
 - 📊 CGPA: 8.8 / 10
-- 🤖 Interested in AI/ML and intelligent systems.
-- 💻 Experienced with Python, backend development and full-stack technologies.
-- 🚀 Focused on building practical, real-world applications.
+- 💻 Programming, backend engineering and application development.
+- 🤖 Artificial Intelligence and Machine Learning.
+- 🚀 Interested in scalable software, intelligent systems and open-source development.
 
 ## Education
 
@@ -39,53 +42,33 @@ I enjoy working across the development lifecycle — from problem-solving and sy
 
 Bachelor of Technology — Computer Science and Engineering (Data Science)
 
-| Academic Detail | Information |
+| Detail | Information |
 |---|---|
-| Graduation | 2028 |
+| Expected Graduation | 2028 |
 | CGPA | 8.8 / 10 |
 | Specialization | Data Science |
 
-## Technical Skills
+## Technical Expertise
 
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,java,js,ts&theme=dark" alt="Programming languages"/>
-</p>
-
-### Frontend Development
+### Core Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind&theme=dark" alt="Frontend technologies"/>
+<img src="https://skillicons.dev/icons?i=ts,python,react,fastapi,postgres,git&theme=dark" alt="Core technologies"/>
 </p>
 
-### Backend Development
+### Additional Technologies & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=flask,django,fastapi,nodejs&theme=dark" alt="Backend technologies"/>
+<img src="https://skillicons.dev/icons?i=java,c,js,flask,django,nodejs,mysql,mongodb,pytorch,tensorflow,opencv,docker&theme=dark" alt="Additional technologies"/>
 </p>
 
-### Databases & Cloud
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,firebase&theme=dark" alt="Databases and cloud"/>
-</p>
-
-### Artificial Intelligence & Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" alt="AI and machine learning"/>
-</p>
-
-### Data Science & Analytics
+**Data Science & Analytics**
 
 `NumPy` · `Pandas` · `Matplotlib` · `Seaborn` · `Power BI` · `Microsoft Excel`
 
-### Development Tools
+**Development Environment**
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,postman,docker,linux&theme=dark" alt="Development tools"/>
-</p>
+`Git` · `GitHub` · `VS Code` · `PyCharm` · `Postman` · `Docker`
 
 ---
 
@@ -94,77 +77,152 @@ Bachelor of Technology — Computer Science and Engineering (Data Science)
 ### AI Suite
 **Autonomous Enterprise Intelligence Platform**
 
-An integrated AI ecosystem designed to bring personal intelligence, software development intelligence and system security into one desktop environment.
+An integrated AI ecosystem designed to unify personal intelligence, software development intelligence and system security within a single desktop environment.
 
-- **JARVIS:** Personal Intelligence — voice, vision, memory and desktop automation.
-- **FRIDAY:** Development Intelligence — coding, debugging and software engineering workflows.
-- **EDITH:** System & Security Intelligence — monitoring and protection.
+**Three specialized intelligence systems:**
 
-Built around a local-first architecture with optional cloud intelligence.
+- **JARVIS — Personal Intelligence:** Voice, vision, memory, automation and desktop interaction.
+- **FRIDAY — Development Intelligence:** Code understanding, refactoring, debugging, development workflows and controlled autonomous development.
+- **EDITH — System & Security Intelligence:** System monitoring, threat awareness and security-focused capabilities.
 
-**Recognition:** 1st Place – Avinya'26 | 1st Place – RoboVeda'26
+**Engineering highlights:**
+- Local-first architecture with optional cloud intelligence.
+- Modular AI orchestration and specialized agent roles.
+- Desktop integration with voice and visual interaction.
+- Extensible architecture for intelligent automation.
 
-[![Website](https://img.shields.io/badge/Explore%20AI%20Suite-00D9FF?style=flat-square&logo=googlechrome&logoColor=black)](https://ai-suite-website-dusky.vercel.app/)
+**Recognition:**
+- 🏆 1st Place — Avinya'26
+- 🏆 1st Place — RoboVeda'26
+
+**Development status:** Actively evolving. Source code is private during development, with public release planned after V4/V5.
+
+[![Project Website](https://img.shields.io/badge/Explore%20AI%20Suite-00D9FF?style=flat-square&logo=googlechrome&logoColor=black)](https://ai-suite-website-dusky.vercel.app/)
 
 ---
-
 ### Neuroverse
+
 **Repository Intelligence & Code Relationship Visualization**
 
-A lightweight Python library and interactive visualization system designed to help developers understand the internal structure and relationships within software repositories.
+An offline-first, AI-free Python library and CLI for understanding software repository structures, discovering code relationships and exploring architecture through interactive 3D visualization.
 
-- Static code analysis and repository exploration.
-- Evidence-based code relationship mapping.
-- Interactive 3D holographic repository visualization.
-- Dependency and architectural relationship exploration.
-- Compact and reusable Python library.
+#### Key capabilities
 
-[![Repository](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CaptainThunderer/NeuroVerse)
+- Static analysis and repository structure discovery.
+- Evidence-backed dependency and relationship mapping.
+- Circular dependency and dead-code detection.
+- Frontend/backend API relationship analysis.
+- Change-impact simulation and architectural insights.
+- Interactive 3D repository visualization.
+- Read-only scanning without executing target code.
+
+**Technology:** Python · Tree-sitter · React · TypeScript · Three.js · FastAPI
+
+#### Available on PyPI
+
+Installable Python package with core functionality and optional visualization dependencies.
+
+[![PyPI Version](https://img.shields.io/pypi/v/neuroverse?style=for-the-badge&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/neuroverse/)
+
+[![Python Versions](https://img.shields.io/pypi/pyversions/neuroverse?style=for-the-badge&logo=python&logoColor=white)](https://pypi.org/project/neuroverse/)
+
+#### Installation
+
+Install the core package:
+
+```bash
+python -m pip install neuroverse
+```
+
+Install with optional interactive 3D visualization dependencies:
+
+```bash
+python -m pip install "neuroverse[viz]"
+```
+
 
 ---
 
 ### EVENTOS
 **Policy-Controlled Event Scheduling & Operational Coordination**
 
-A collaborative software project focused on event scheduling and handling real-world operational disruptions through controlled schedule recovery.
+A collaborative event coordination platform focused on managing schedules and handling real-world operational disruptions through controlled schedule recovery.
 
+**Key capabilities:**
 - Multi-user event and organization management.
-- Flexible scheduling and task dependencies.
+- Constraint-aware scheduling and task dependencies.
 - Staff assignments and incident reporting.
-- Deterministic schedule optimization and recovery proposals.
-- Participant acknowledgments and organizer-controlled schedule commits.
-- Transactional backend architecture using PostgreSQL.
+- Deterministic schedule recovery proposals.
+- Participant acknowledgments and organizer-controlled commits.
+- Transactional data consistency using PostgreSQL.
 
 **Technology:** Flutter · Dart · Serverpod · PostgreSQL · Gemini · n8n
 
-[![Repository](https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gorgeousChampion/Eventos)
+**Contribution:** Collaborator in the development of the project.
+
+[![GitHub Repository](https://img.shields.io/badge/Explore%20EVENTOS-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gorgeousChampion/Eventos)
+
+---
+
+### SmartZero 2.0
+**Interactive Data Structures & Algorithms Learning Platform**
+
+An interactive learning platform designed to make data structures and algorithms easier to understand through visual explanations and step-by-step execution.
+
+**Key capabilities:**
+- Interactive algorithm visualization.
+- Synchronized code execution and variable-state tracking.
+- Visual learning experiences for programming concepts.
+- Structured demonstrations of algorithm behaviour.
+
+**Technology:** TypeScript · React · Next.js · Excalidraw
+
+---
+
+### SmartSync Inventory
+**Real-Time Inventory Management System**
+
+An inventory management application focused on structured stock management and synchronized inventory operations.
+
+**Key capabilities:**
+- Inventory and stock record management.
+- Transaction tracking and stock updates.
+- Multi-store inventory workflows.
+- Demand analysis and inventory monitoring.
+
+**Technology:** React · Python · FastAPI · Supabase · PostgreSQL
 
 ---
 
 ### RailMind
 **Railway Technology & Backend Development**
 
-A railway-focused software project involving backend development and data-driven application functionality.
+A railway-focused software project exploring backend functionality and data-driven railway applications.
+
+**Focus:** Backend development · Python · Database integration
+
+---
 
 ### ChronoKeep
-**Application Development**
+**Document Expiry & Renewal Management**
 
-A productivity-oriented project focused on practical application functionality and structured workflows.
+An application focused on helping users organize important documents, monitor expiry dates and manage renewal workflows.
 
-### SmartZero 2.0
-**Backend Development**
+**Focus:** Document management · Expiry tracking · Python · Application development
 
-A software project involving backend application development and implementation of core functionality.
-
-### SmartSync Inventory
-**Inventory Management**
-
-An inventory management application focused on structured data handling and inventory workflows.
+---
 
 ### TruthLens AI
-**Machine Learning & Text Classification**
+**Machine Learning-Based Text Classification**
 
-An AI/ML internship project developed using FastAPI, TF-IDF and Naive Bayes techniques for text classification and information analysis.
+An AI/ML project developed during an internship, exploring automated text classification using natural language processing and machine learning.
+
+**Key implementation:**
+- TF-IDF feature extraction.
+- Naive Bayes classification.
+- REST API development.
+
+**Technology:** Python · FastAPI · Scikit-learn
 
 ---
 
@@ -175,43 +233,44 @@ An AI/ML internship project developed using FastAPI, TF-IDF and Naive Bayes tech
 
 - Worked on practical AI/ML application development.
 - Developed TruthLens AI using FastAPI and machine learning techniques.
-- Explored machine learning-based text classification.
+- Explored text classification and NLP-based workflows.
 
 ### Data Science Intern — Cognifyz Technologies
 *February 2026 – March 2026*
 
 - Worked on data science-oriented tasks and analytical workflows.
 - Applied Python-based data processing and analysis techniques.
+- Explored practical applications of data analytics.
 
 ---
 
 ## Leadership & Achievements
 
-**Infinitix Club — Data Head**
+### Infinitix Club — Data Head
 
-- Contributed to technical event planning and project development initiatives.
+- Contributed to technical event planning and execution.
 - Coordinated hackathon activities and supported participating teams.
-- Participated in organizing technical learning and project exhibition activities.
+- Participated in organizing technical learning initiatives and project exhibitions.
 
-**SmartED — Campus Ambassador**
+### SmartED — Campus Ambassador
 
 - Represented the platform within the campus community.
 
-**Technical Achievements**
+### Technical Achievements
 
-- 🏆 1st Place — Avinya'26.
-- 🏆 1st Place — RoboVeda'26.
+- 🏆 **Avinya'26:** 1st Place.
+- 🏆 **RoboVeda'26:** 1st Place.
 - Technical event coordination and hackathon management experience.
 
 ---
 
-## Areas of Interest
+## Current Interests
 
 - Advanced Machine Learning and Deep Learning.
-- Intelligent software systems and AI agents.
-- Scalable backend architecture and API engineering.
+- Intelligent systems and AI agent architectures.
+- Scalable backend engineering and system design.
 - Static analysis and developer productivity tools.
-- Open-source software development.
+- Open-source software and collaborative development.
 
 ---
 
